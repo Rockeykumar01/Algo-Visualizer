@@ -43,8 +43,7 @@ Algo-Visualizer/
 
 1. Clone this repo:
    ```bash
-   git clone https://github.com/vikashyadav-07/Algo-visualizer.git
-   cd Algo-visualizer
+   https://github.com/Rockeykumar01/Algo-Visualizer
 
 ---
 
@@ -57,8 +56,7 @@ Algo-Visualizer/
 
 1. Clone this repo:
    ```bash
-   git clone https://github.com/vikashyadav-07/Algo-visualizer.git
-   cd Algo-visualizer
+   git clone https://github.com/Rockeykumar01/Algo-Visualizer
 
 Install dependencies:
 
